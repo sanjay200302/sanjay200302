@@ -17,7 +17,7 @@ I'm **SanjayKumar**, An Artificial Intelligence & Machine Learning Engineer [fre
 ![Azure AI Agents](https://img.shields.io/badge/Azure_AI_Agents-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-FF6B35?style=for-the-badge)
-![style=for-the-badge] https://img.shields.io/badge/Prompt_Engineering-purple?style=for-the-badge
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-purple?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
